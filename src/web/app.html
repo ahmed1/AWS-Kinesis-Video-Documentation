@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Otto</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="appgrid">
+    <div class="chatcol">
+      <div class="chathead">
+        <div><span class="brand">otto<span class="dot">.</span></span> <span class="small" id="tenant-name"></span></div>
+        <div class="row">
+          <button class="secondary" id="btn-brief">Morning brief</button>
+        </div>
+      </div>
+      <div class="msgs" id="msgs"></div>
+      <div class="composer">
+        <input type="text" id="box" placeholder="Text Otto like you'd text a chief of staff…" autocomplete="off" />
+        <button id="send">Send</button>
+      </div>
+    </div>
+
+    <div class="sidecol">
+      <div class="tabs">
+        <button data-tab="approvals" class="active">Approvals<span id="approvals-badge"></span></button>
+        <button data-tab="findings">Findings</button>
+        <button data-tab="automations">Automations</button>
+        <button data-tab="activity">Activity</button>
+        <button data-tab="workspace">Workspace</button>
+      </div>
+      <div class="tabbody" id="tabbody"></div>
+    </div>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>

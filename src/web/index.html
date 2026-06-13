@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Otto — your AI chief of staff</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="shell">
+    <div class="brand">otto<span class="dot">.</span></div>
+
+    <!-- Step 1: the only form in the product -->
+    <section id="step-welcome">
+      <h1>Hire your chief of staff.</h1>
+      <p class="muted">Otto reads your business — email, books, calendar — and runs the work you shouldn't be doing. Two fields, one connection, and it gets to work.</p>
+      <div class="card">
+        <h2>First, the basics</h2>
+        <p><input type="text" id="name" placeholder="Your name" /></p>
+        <p><input type="tel" id="phone" placeholder="Mobile number (this is where Otto lives)" /></p>
+        <button id="btn-start">Continue</button>
+      </div>
+    </section>
+
+    <!-- Step 2: one connection -->
+    <section id="step-connect" class="hidden">
+      <h1>Connect your inbox.</h1>
+      <p class="muted">Read-only. Otto reads to learn the business — it can't send, delete, or change anything. Every additional permission is asked for later, in context, after it's earned.</p>
+      <div class="card">
+        <button id="btn-connect">Connect Google — read-only</button>
+        <p class="small" id="demo-note"></p>
+      </div>
+    </section>
+
+    <!-- Step 3: ticker + interview run in parallel -->
+    <section id="step-ticker" class="hidden">
+      <h1>Reading your business…</h1>
+      <p class="muted">This is Otto's first day on the job. Watch it learn.</p>
+      <div class="card ticker" id="ticker"></div>
+      <div class="card hidden" id="interview">
+        <h2>While I read — a few questions</h2>
+        <p class="muted small">Only the things I can't figure out from your mail.</p>
+        <div id="iv-question"></div>
+        <div id="iv-chips"></div>
+        <div class="row" style="margin-top:10px">
+          <input type="text" id="iv-free" placeholder="Or type your answer…" />
+          <button class="secondary" id="iv-send">Answer</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Step 4: the briefing — the magic moment -->
+    <section id="step-briefing" class="hidden">
+      <h1>Your first briefing.</h1>
+      <div class="card">
+        <div class="briefing" id="briefing-text"></div>
+      </div>
+      <button id="btn-open">Open Otto →</button>
+      <p class="small">From here on, Otto lives in your messages. The app is just for approvals and control.</p>
+    </section>
+  </div>
+  <script src="/onboarding.js"></script>
+</body>
+</html>

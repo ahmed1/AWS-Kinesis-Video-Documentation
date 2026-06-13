@@ -1,0 +1,246 @@
+{
+  "owner": { "name": "Bob Hartley", "email": "bob@hartleyproperties.com", "phone": "+14155550142" },
+  "note": "Golden inbox: SF landlord, 6 buildings / 41 units. {{DATE+N}} tokens resolve to (now + N days) at load time; daysAgo positions each email relative to now. Planted catches: ABC Plumbing quote/invoice mismatch, unanswered tenant maintenance email, property tax + insurance deadlines with no calendar coverage, dropped COI commitment.",
+  "emails": [
+    {
+      "id": "e001", "threadId": "t-plumb-wh", "daysAgo": 9, "direction": "in",
+      "from": "mike@abcplumbing.com", "fromName": "Mike Torres", "to": "bob@hartleyproperties.com",
+      "subject": "Quote — water heater replacement, 1234 Folsom St unit 8",
+      "body": "Hi Bob,\n\nPer the site visit yesterday: the 40-gal water heater in unit 8 at 1234 Folsom St is done. Quote to replace with same-spec Rheem: $840 total, parts and labor. Can get it done Thursday if you approve.\n\nMike Torres\nABC Plumbing"
+    },
+    {
+      "id": "e002", "threadId": "t-plumb-wh", "daysAgo": 8, "direction": "out",
+      "from": "bob@hartleyproperties.com", "fromName": "Bob Hartley", "to": "mike@abcplumbing.com",
+      "subject": "Re: Quote — water heater replacement, 1234 Folsom St unit 8",
+      "body": "Approved, go ahead Thursday. Tenant in unit 8 is home after 3pm. Thanks Mike."
+    },
+    {
+      "id": "e003", "threadId": "t-plumb-wh", "daysAgo": 2, "direction": "in",
+      "from": "mike@abcplumbing.com", "fromName": "Mike Torres", "to": "bob@hartleyproperties.com",
+      "subject": "Invoice #2241 — water heater replacement, 1234 Folsom St unit 8",
+      "body": "Bob,\n\nWork completed. Invoice #2241 attached: total $1,240 — water heater replacement plus haul-away and a shutoff valve we had to swap.\n\nNet 15. Thanks,\nMike Torres\nABC Plumbing"
+    },
+    {
+      "id": "e004", "threadId": "t-lee-leak", "daysAgo": 4, "direction": "in",
+      "from": "marcus.lee.sf@gmail.com", "fromName": "Marcus Lee", "to": "bob@hartleyproperties.com",
+      "subject": "Water stain on ceiling — unit 12, 1234 Folsom St",
+      "body": "Hi Bob,\n\nThere's a brown water stain spreading on my bedroom ceiling in unit 12 at 1234 Folsom St, maybe from the roof or the unit above. It got bigger after the rain this week. Can someone take a look soon?\n\nThanks,\nMarcus"
+    },
+    {
+      "id": "e005", "threadId": "t-sftax", "daysAgo": 12, "direction": "in",
+      "from": "notices@sftreasurer.org", "fromName": "SF Treasurer & Tax Collector", "to": "bob@hartleyproperties.com",
+      "subject": "Secured Property Tax — installment due {{DATE+38}}",
+      "body": "This is a reminder that the next secured property tax installment for parcels under HARTLEY PROPERTIES is due {{DATE+38}}. Payments received after the due date are subject to a 10% penalty. Parcels: 1234 Folsom St, 88 Harriet St, 642 Castro St, 1500 Howard St, 77 Page St, 210 Fillmore St."
+    },
+    {
+      "id": "e006", "threadId": "t-ins", "daysAgo": 20, "direction": "in",
+      "from": "renewals@bayshieldins.com", "fromName": "BayShield Insurance", "to": "bob@hartleyproperties.com",
+      "subject": "Policy BPP-4471 — renewal notice",
+      "body": "Dear policyholder,\n\nYour commercial property policy BPP-4471 renews on {{DATE+52}}. Premium for the upcoming term: $18,940 (up 6% from last term). Please review the enclosed terms; contact your agent to make changes before the renewal date."
+    },
+    {
+      "id": "e007", "threadId": "t-rentboard", "daysAgo": 95, "direction": "in",
+      "from": "jpark@parklegal.com", "fromName": "Jen Park", "to": "bob@hartleyproperties.com",
+      "subject": "88 Harriet St #3B — rent board petition filed",
+      "body": "Bob,\n\nThe tenant in 88 Harriet St unit 3B (Dana Whitfield) filed a petition with the SF Rent Board alleging a substantial decrease in housing services (heating). I'll handle the response. Send me the heating repair invoices for the last 18 months when you can.\n\nJen Park\nPark Legal"
+    },
+    {
+      "id": "e008", "threadId": "t-rentboard", "daysAgo": 6, "direction": "in",
+      "from": "jpark@parklegal.com", "fromName": "Jen Park", "to": "bob@hartleyproperties.com",
+      "subject": "Re: 88 Harriet St #3B — rent board petition",
+      "body": "Bob,\n\nThe Rent Board hearing for the 88 Harriet St #3B petition is scheduled for {{DATE+24}} at 9:30am, 25 Van Ness Ave. I need your declaration signed and the boiler service records no later than one week before the hearing. I'll prep you the week prior.\n\nJen"
+    },
+    {
+      "id": "e009", "threadId": "t-rentboard", "daysAgo": 5, "direction": "out",
+      "from": "bob@hartleyproperties.com", "fromName": "Bob Hartley", "to": "jpark@parklegal.com",
+      "subject": "Re: 88 Harriet St #3B — rent board petition",
+      "body": "Got it Jen, I'll pull the boiler records this weekend. Please calendar the prep call."
+    },
+    {
+      "id": "e010", "threadId": "t-dana", "daysAgo": 30, "direction": "in",
+      "from": "dana.whitfield@gmail.com", "fromName": "Dana Whitfield", "to": "bob@hartleyproperties.com",
+      "subject": "Heat still not working properly — 88 Harriet #3B",
+      "body": "Bob,\n\nThe radiator in my unit (3B at 88 Harriet) is still barely warm. This has been going on since last winter. I've asked four times now. If this isn't fixed I'm escalating to the rent board.\n\nDana Whitfield"
+    },
+    {
+      "id": "e011", "threadId": "t-dana", "daysAgo": 29, "direction": "out",
+      "from": "bob@hartleyproperties.com", "fromName": "Bob Hartley", "to": "dana.whitfield@gmail.com",
+      "subject": "Re: Heat still not working properly — 88 Harriet #3B",
+      "body": "Dana, I hear you. I've scheduled the boiler tech for this Thursday morning and asked him to check the riser to 3B specifically. I'll follow up after the visit.\n\nBob"
+    },
+    {
+      "id": "e012", "threadId": "t-coi", "daysAgo": 12, "direction": "out",
+      "from": "bob@hartleyproperties.com", "fromName": "Bob Hartley", "to": "lisa@bayviewhoa.com",
+      "subject": "Re: Certificate of insurance for 642 Castro St",
+      "body": "Hi Lisa,\n\nSorry for the delay. I'll send the updated certificate of insurance by Friday — waiting on one rider from BayShield.\n\nBob"
+    },
+    {
+      "id": "e013", "threadId": "t-maria-oct", "daysAgo": 10, "direction": "in",
+      "from": "maria.g@books-sf.com", "fromName": "Maria Gonzales", "to": "bob@hartleyproperties.com",
+      "subject": "October books reconciled",
+      "body": "Hi Bob,\n\nOctober is reconciled in QuickBooks. Gross rents collected: $93,600 across your 6 buildings. Three transactions I couldn't categorize — two Home Depot charges ($412.18, $89.40) and a wire for $2,500 labeled 'HARRIET'. Can you tell me what these were?\n\nAlso a reminder that the owner draw usually goes out around the 10th.\n\nMaria"
+    },
+    {
+      "id": "e014", "threadId": "t-maria-sep", "daysAgo": 40, "direction": "in",
+      "from": "maria.g@books-sf.com", "fromName": "Maria Gonzales", "to": "bob@hartleyproperties.com",
+      "subject": "September books reconciled",
+      "body": "Hi Bob,\n\nSeptember is closed. Gross rents $92,800. Vacancy at 77 Page St unit 4 is the only gap. QuickBooks is current through 9/30.\n\nMaria"
+    },
+    {
+      "id": "e015", "threadId": "t-cpa-q3", "daysAgo": 50, "direction": "in",
+      "from": "sam@okaforcpa.com", "fromName": "Sam Okafor", "to": "bob@hartleyproperties.com",
+      "subject": "Q3 estimated payments + entity reminder",
+      "body": "Bob,\n\nQ3 estimates: $11,200 federal / $4,800 CA, split across Folsom LLC and Bayview Holdings LLC as before. Vouchers attached. Also flagging now: we should review the depreciation schedules for both LLCs before year-end.\n\nSam Okafor, CPA"
+    },
+    {
+      "id": "e016", "threadId": "t-cpa-q3", "daysAgo": 49, "direction": "out",
+      "from": "bob@hartleyproperties.com", "fromName": "Bob Hartley", "to": "sam@okaforcpa.com",
+      "subject": "Re: Q3 estimated payments + entity reminder",
+      "body": "Thanks Sam, payments scheduled. Let's do the depreciation review in November."
+    },
+    {
+      "id": "e017", "threadId": "t-af-sum", "daysAgo": 25, "direction": "in",
+      "from": "no-reply@appfolio.com", "fromName": "AppFolio", "to": "bob@hartleyproperties.com",
+      "subject": "Monthly portfolio summary — Hartley Properties",
+      "body": "Portfolio summary: 41 units across 6 properties. Occupied: 39. Vacant: 77 Page St #4, 210 Fillmore St #2. Open maintenance requests: 3. Delinquencies over 30 days: 1 (Kevin Doyle, 1500 Howard St #6, $2,150)."
+    },
+    {
+      "id": "e018", "threadId": "t-af-p1", "daysAgo": 3, "direction": "in",
+      "from": "no-reply@appfolio.com", "fromName": "AppFolio", "to": "bob@hartleyproperties.com",
+      "subject": "Rent payment received — $2,850",
+      "body": "Rent payment received: $2,850 from unit 5, 1234 Folsom St. Posted to ledger."
+    },
+    {
+      "id": "e019", "threadId": "t-af-p2", "daysAgo": 4, "direction": "in",
+      "from": "no-reply@appfolio.com", "fromName": "AppFolio", "to": "bob@hartleyproperties.com",
+      "subject": "Rent payment received — $2,400",
+      "body": "Rent payment received: $2,400 from unit 2, 88 Harriet St. Posted to ledger."
+    },
+    {
+      "id": "e020", "threadId": "t-af-m1", "daysAgo": 4, "direction": "in",
+      "from": "no-reply@appfolio.com", "fromName": "AppFolio", "to": "bob@hartleyproperties.com",
+      "subject": "Maintenance request submitted — unit 12, 1234 Folsom St",
+      "body": "New maintenance request: 'Water stain on bedroom ceiling, getting bigger after rain.' Submitted by tenant Marcus Lee, unit 12, 1234 Folsom St. Priority: high."
+    },
+    {
+      "id": "e021", "threadId": "t-af-lease", "daysAgo": 8, "direction": "in",
+      "from": "no-reply@appfolio.com", "fromName": "AppFolio", "to": "bob@hartleyproperties.com",
+      "subject": "Lease expiring in 60 days — unit 7, 1234 Folsom St",
+      "body": "The lease for unit 7, 1234 Folsom St (tenant: Priya Raman) expires on {{DATE+60}}. Consider sending a renewal offer."
+    },
+    {
+      "id": "e022", "threadId": "t-qb", "daysAgo": 5, "direction": "in",
+      "from": "no-reply@quickbooks.intuit.com", "fromName": "QuickBooks", "to": "bob@hartleyproperties.com",
+      "subject": "Your QuickBooks Online invoice for November",
+      "body": "Your monthly QuickBooks Online subscription invoice: $90.00 was charged to the card on file."
+    },
+    {
+      "id": "e023", "threadId": "t-roof", "daysAgo": 60, "direction": "in",
+      "from": "estimates@ggroofing.com", "fromName": "Golden Gate Roofing", "to": "bob@hartleyproperties.com",
+      "subject": "Estimate — flat roof patch, 88 Harriet St",
+      "body": "Estimate for patching the flat roof membrane at 88 Harriet St (rear section over units 3A/3B): $4,200 including materials and disposal. Valid 30 days."
+    },
+    {
+      "id": "e024", "threadId": "t-roof", "daysAgo": 58, "direction": "out",
+      "from": "bob@hartleyproperties.com", "fromName": "Bob Hartley", "to": "estimates@ggroofing.com",
+      "subject": "Re: Estimate — flat roof patch, 88 Harriet St",
+      "body": "Approved. Please coordinate access with the tenants in 3A and 3B directly, and copy me."
+    },
+    {
+      "id": "e025", "threadId": "t-roof", "daysAgo": 45, "direction": "in",
+      "from": "billing@ggroofing.com", "fromName": "Golden Gate Roofing", "to": "bob@hartleyproperties.com",
+      "subject": "Invoice 8841 — flat roof patch, 88 Harriet St",
+      "body": "Invoice 8841 for the completed roof patch at 88 Harriet St: $4,200, matching the approved estimate. Net 30. Thank you for your business."
+    },
+    {
+      "id": "e026", "threadId": "t-late", "daysAgo": 41, "direction": "out",
+      "from": "bob@hartleyproperties.com", "fromName": "Bob Hartley", "to": "kevin.doyle.sf@gmail.com",
+      "subject": "October rent past due — 1500 Howard St #6",
+      "body": "Kevin,\n\nOctober rent ($2,150) hasn't come through yet. Please send via Zelle or drop a check this week. If something's going on, call me and we'll work it out.\n\nBob"
+    },
+    {
+      "id": "e027", "threadId": "t-late", "daysAgo": 38, "direction": "in",
+      "from": "kevin.doyle.sf@gmail.com", "fromName": "Kevin Doyle", "to": "bob@hartleyproperties.com",
+      "subject": "Re: October rent past due — 1500 Howard St #6",
+      "body": "Bob, sorry — between jobs right now. I can pay half now and half on the 25th. Is that OK?"
+    },
+    {
+      "id": "e028", "threadId": "t-late", "daysAgo": 37, "direction": "out",
+      "from": "bob@hartleyproperties.com", "fromName": "Bob Hartley", "to": "kevin.doyle.sf@gmail.com",
+      "subject": "Re: October rent past due — 1500 Howard St #6",
+      "body": "That works, Kevin. Half now, half on the 25th. Thanks for telling me straight."
+    },
+    {
+      "id": "e029", "threadId": "t-chase-1", "daysAgo": 6, "direction": "in",
+      "from": "no.reply.alerts@chase.com", "fromName": "Chase", "to": "bob@hartleyproperties.com",
+      "subject": "Zelle payment received: $2,150.00",
+      "body": "You received a Zelle payment of $2,150.00 from KEVIN DOYLE to account ending 4421."
+    },
+    {
+      "id": "e030", "threadId": "t-docusign", "daysAgo": 55, "direction": "in",
+      "from": "dse@docusign.net", "fromName": "DocuSign", "to": "bob@hartleyproperties.com",
+      "subject": "Completed: Lease renewal — 642 Castro St unit 3",
+      "body": "Your document 'Lease Renewal — 642 Castro St unit 3 (tenant: A. Okada)' has been completed by all parties. A copy is attached."
+    },
+    {
+      "id": "e031", "threadId": "t-dana", "daysAgo": 15, "direction": "in",
+      "from": "dana.whitfield@gmail.com", "fromName": "Dana Whitfield", "to": "bob@hartleyproperties.com",
+      "subject": "Re: Heat still not working properly — 88 Harriet #3B",
+      "body": "The tech came but it's only marginally better. My lawyer says the petition stands. See you at the hearing."
+    },
+    {
+      "id": "e032", "threadId": "t-dana", "daysAgo": 14, "direction": "out",
+      "from": "bob@hartleyproperties.com", "fromName": "Bob Hartley", "to": "dana.whitfield@gmail.com",
+      "subject": "Re: Heat still not working properly — 88 Harriet #3B",
+      "body": "Understood, Dana. The boiler riser work is scheduled and I've passed everything to my attorney. We'll let the process run."
+    },
+    {
+      "id": "e033", "threadId": "t-af-old1", "daysAgo": 400, "direction": "in",
+      "from": "no-reply@appfolio.com", "fromName": "AppFolio", "to": "bob@hartleyproperties.com",
+      "subject": "Rent payment received — $2,750",
+      "body": "Rent payment received: $2,750 from unit 1, 210 Fillmore St. Posted to ledger."
+    },
+    {
+      "id": "e034", "threadId": "t-tax-old", "daysAgo": 200, "direction": "in",
+      "from": "notices@sftreasurer.org", "fromName": "SF Treasurer & Tax Collector", "to": "bob@hartleyproperties.com",
+      "subject": "Secured Property Tax — payment confirmed",
+      "body": "Payment received for secured property tax installment, parcels under HARTLEY PROPERTIES. Total: $41,380. Thank you."
+    },
+    {
+      "id": "e035", "threadId": "t-maria-old", "daysAgo": 300, "direction": "in",
+      "from": "maria.g@books-sf.com", "fromName": "Maria Gonzales", "to": "bob@hartleyproperties.com",
+      "subject": "January books reconciled",
+      "body": "January closed. Gross rents $89,900. Note: insurance premium and property tax both hit in this period, cash was tight but fine.\n\nMaria"
+    },
+    {
+      "id": "e036", "threadId": "t-vendor-hvac", "daysAgo": 130, "direction": "in",
+      "from": "service@mishinhvac.com", "fromName": "Mishin HVAC", "to": "bob@hartleyproperties.com",
+      "subject": "Boiler service report — 88 Harriet St",
+      "body": "Annual boiler service completed at 88 Harriet St. Notes: riser valve to unit 3B partially seized, recommend replacement ($650). Report attached.\n\nMishin HVAC"
+    },
+    {
+      "id": "e037", "threadId": "t-af-p3", "daysAgo": 33, "direction": "in",
+      "from": "no-reply@appfolio.com", "fromName": "AppFolio", "to": "bob@hartleyproperties.com",
+      "subject": "Rent payment received — $3,100",
+      "body": "Rent payment received: $3,100 from unit 9, 1234 Folsom St. Posted to ledger."
+    },
+    {
+      "id": "e038", "threadId": "t-af-p4", "daysAgo": 34, "direction": "in",
+      "from": "no-reply@appfolio.com", "fromName": "AppFolio", "to": "bob@hartleyproperties.com",
+      "subject": "Rent payment received — $2,600",
+      "body": "Rent payment received: $2,600 from unit 2, 77 Page St. Posted to ledger."
+    },
+    {
+      "id": "e039", "threadId": "t-maria-oct", "daysAgo": 9, "direction": "out",
+      "from": "bob@hartleyproperties.com", "fromName": "Bob Hartley", "to": "maria.g@books-sf.com",
+      "subject": "Re: October books reconciled",
+      "body": "Maria — Home Depot was supplies for the Folsom hallway repaint, the $2,500 wire was the Harriet roof deposit. Will get you receipts."
+    },
+    {
+      "id": "e040", "threadId": "t-cpa-yearend", "daysAgo": 1, "direction": "in",
+      "from": "sam@okaforcpa.com", "fromName": "Sam Okafor", "to": "bob@hartleyproperties.com",
+      "subject": "Year-end planning — need November P&L",
+      "body": "Bob,\n\nFor the year-end planning session I need the November P&L from QuickBooks once Maria closes the month, plus the final invoice on the Harriet roof job. Let's also lock a date for the depreciation review we postponed.\n\nSam"
+    }
+  ]
+}

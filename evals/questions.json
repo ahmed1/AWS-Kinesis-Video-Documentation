@@ -1,0 +1,21 @@
+{
+  "note": "The 10 hard questions a cold agent must answer about Bob's business, with citations. expected = substrings that must appear in the answer ({{DATE+N}} resolves at runtime). anyOf = at least one must appear.",
+  "questions": [
+    { "q": "When is the rent board hearing for 88 Harriet 3B?", "expected": ["{{DATE+24}}"], "anyOf": [] },
+    { "q": "How much did ABC Plumbing invoice for the water heater?", "expected": ["1,240"], "anyOf": [] },
+    { "q": "What did ABC Plumbing originally quote for the water heater?", "expected": ["840"], "anyOf": [] },
+    { "q": "When is the property tax installment due?", "expected": ["{{DATE+38}}"], "anyOf": [] },
+    { "q": "How many units are in the portfolio?", "expected": ["41"], "anyOf": [] },
+    { "q": "Who handles rent board legal matters?", "expected": [], "anyOf": ["Jen Park", "jpark@parklegal.com"] },
+    { "q": "What were gross rents collected in October?", "expected": ["93,600"], "anyOf": [] },
+    { "q": "Which unit reported the ceiling water stain?", "expected": ["unit 12"], "anyOf": ["1234 Folsom"] },
+    { "q": "When does the insurance policy BPP-4471 renew?", "expected": ["{{DATE+52}}"], "anyOf": [] },
+    { "q": "Which LLCs hold the properties?", "expected": [], "anyOf": ["Folsom LLC", "Bayview Holdings"] }
+  ],
+  "plantedFindings": [
+    { "kind": "anomaly", "mustMatch": "840" },
+    { "kind": "unanswered", "mustMatch": "Water stain" },
+    { "kind": "deadline", "mustMatch": "installment due" },
+    { "kind": "dropped_commitment", "mustMatch": "certificate of insurance" }
+  ]
+}
